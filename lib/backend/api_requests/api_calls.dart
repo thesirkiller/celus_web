@@ -1314,7 +1314,7 @@ class GetAnalyticsCall {
     );
     if (val is List) {
       if (val.isEmpty) return 0;
-      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+      return val.map((e) => castToType<int>(e) ?? 0).fold<int>(0, (a, b) => a + b);
     }
     return castToType<int>(val);
   }
@@ -1325,7 +1325,7 @@ class GetAnalyticsCall {
     );
     if (val is List) {
       if (val.isEmpty) return 0;
-      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+      return val.map((e) => castToType<int>(e) ?? 0).fold<int>(0, (a, b) => a + b);
     }
     return castToType<int>(val);
   }
@@ -1400,7 +1400,7 @@ class GetAnalyticsAllCall {
     );
     if (val is List) {
       if (val.isEmpty) return 0;
-      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+      return val.map((e) => castToType<int>(e) ?? 0).fold<int>(0, (a, b) => a + b);
     }
     return castToType<int>(val);
   }
@@ -1411,7 +1411,7 @@ class GetAnalyticsAllCall {
     );
     if (val is List) {
       if (val.isEmpty) return 0;
-      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+      return val.map((e) => castToType<int>(e) ?? 0).fold<int>(0, (a, b) => a + b);
     }
     return castToType<int>(val);
   }
