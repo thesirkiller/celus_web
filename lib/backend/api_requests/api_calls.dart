@@ -1247,25 +1247,38 @@ class GetAnalyticsCall {
       
       final total = lCount + rCount + pCount;
       
+      var byFeatureList = [
+        {
+          'featureType': 'laudo',
+          'totalAccess': lCount * 5,
+          'uniqueResources': lCount,
+        },
+        {
+          'featureType': 'resumo',
+          'totalAccess': rCount * 5,
+          'uniqueResources': rCount,
+        },
+        {
+          'featureType': 'protocolo',
+          'totalAccess': pCount * 5,
+          'uniqueResources': pCount,
+        }
+      ];
+
+      if (featureType != null && featureType.isNotEmpty) {
+        String target = '';
+        if (featureType.startsWith('laud')) target = 'laudo';
+        else if (featureType.startsWith('resum')) target = 'resumo';
+        else if (featureType.startsWith('protocol')) target = 'protocolo';
+        
+        if (target.isNotEmpty) {
+          byFeatureList = byFeatureList.where((item) => item['featureType'] == target).toList();
+        }
+      }
+
       final body = {
         'totalAccess': total * 5,
-        'byFeature': [
-          {
-            'featureType': 'laudo',
-            'totalAccess': lCount * 5,
-            'uniqueResources': lCount,
-          },
-          {
-            'featureType': 'resumo',
-            'totalAccess': rCount * 5,
-            'uniqueResources': rCount,
-          },
-          {
-            'featureType': 'protocolo',
-            'totalAccess': pCount * 5,
-            'uniqueResources': pCount,
-          }
-        ]
+        'byFeature': byFeatureList,
       };
       
       return ApiCallResponse(body, {}, 200);
@@ -1283,18 +1296,39 @@ class GetAnalyticsCall {
         r'''$.byFeature''',
         true,
       ) as List?;
-  String? featureType(dynamic response) => castToType<String>(getJsonField(
-        response,
-        r'''$.byFeature[:].featureType''',
-      ));
-  int? totalAcessFeature(dynamic response) => castToType<int>(getJsonField(
-        response,
-        r'''$.byFeature[:].totalAccess''',
-      ));
-  int? uniqueResource(dynamic response) => castToType<int>(getJsonField(
-        response,
-        r'''$.byFeature[:].uniqueResources''',
-      ));
+  String? featureType(dynamic response) {
+    final val = getJsonField(
+      response,
+      r'''$.byFeature[:].featureType''',
+    );
+    if (val is List) {
+      if (val.isEmpty) return null;
+      return castToType<String>(val.first);
+    }
+    return castToType<String>(val);
+  }
+  int? totalAcessFeature(dynamic response) {
+    final val = getJsonField(
+      response,
+      r'''$.byFeature[:].totalAccess''',
+    );
+    if (val is List) {
+      if (val.isEmpty) return 0;
+      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+    }
+    return castToType<int>(val);
+  }
+  int? uniqueResource(dynamic response) {
+    final val = getJsonField(
+      response,
+      r'''$.byFeature[:].uniqueResources''',
+    );
+    if (val is List) {
+      if (val.isEmpty) return 0;
+      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+    }
+    return castToType<int>(val);
+  }
 }
 
 class GetAnalyticsAllCall {
@@ -1348,18 +1382,39 @@ class GetAnalyticsAllCall {
         r'''$.byFeature''',
         true,
       ) as List?;
-  String? featureType(dynamic response) => castToType<String>(getJsonField(
-        response,
-        r'''$.byFeature[:].featureType''',
-      ));
-  int? totalAcessFeature(dynamic response) => castToType<int>(getJsonField(
-        response,
-        r'''$.byFeature[:].totalAccess''',
-      ));
-  int? uniqueResource(dynamic response) => castToType<int>(getJsonField(
-        response,
-        r'''$.byFeature[:].uniqueResources''',
-      ));
+  String? featureType(dynamic response) {
+    final val = getJsonField(
+      response,
+      r'''$.byFeature[:].featureType''',
+    );
+    if (val is List) {
+      if (val.isEmpty) return null;
+      return castToType<String>(val.first);
+    }
+    return castToType<String>(val);
+  }
+  int? totalAcessFeature(dynamic response) {
+    final val = getJsonField(
+      response,
+      r'''$.byFeature[:].totalAccess''',
+    );
+    if (val is List) {
+      if (val.isEmpty) return 0;
+      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+    }
+    return castToType<int>(val);
+  }
+  int? uniqueResource(dynamic response) {
+    final val = getJsonField(
+      response,
+      r'''$.byFeature[:].uniqueResources''',
+    );
+    if (val is List) {
+      if (val.isEmpty) return 0;
+      return val.map((e) => castToType<int>(e) ?? 0).fold(0, (a, b) => a + b);
+    }
+    return castToType<int>(val);
+  }
 }
 
 class GetAvaliationCall {
