@@ -85,17 +85,18 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
           top: true,
           child: Row(
             mainAxisSize: MainAxisSize.max,
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Column(
                 mainAxisSize: MainAxisSize.max,
                 children: [
-                  Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(16.0, 16.0, 0.0, 0.0),
-                    child: Container(
-                      width: 72.0,
-                      height: 650.0,
+                  Expanded(
+                    child: Padding(
+                      padding:
+                          EdgeInsetsDirectional.fromSTEB(16.0, 16.0, 0.0, 16.0),
+                      child: Container(
+                        width: 72.0,
+                        height: double.infinity,
                       decoration: BoxDecoration(
                         color: FlutterFlowTheme.of(context).secondaryBackground,
                         borderRadius: BorderRadius.circular(16.0),
@@ -306,10 +307,12 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                       ),
                     ),
                   ),
+                  ),
                 ],
               ),
-              Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(32.0, 16.0, 32.0, 16.0),
+              Expanded(
+                child: Padding(
+                  padding: EdgeInsetsDirectional.fromSTEB(32.0, 16.0, 32.0, 16.0),
                 child: FutureBuilder<ApiCallResponse>(
                   future: (_model.apiRequestCompleter1 ??=
                           Completer<ApiCallResponse>()
@@ -347,7 +350,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                             crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
                               Container(
-                                width: 1160.0,
+                                width: double.infinity,
                                 height: 72.0,
                                 decoration: BoxDecoration(
                                   color: FlutterFlowTheme.of(context)
@@ -470,7 +473,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                             mainAxisSize: MainAxisSize.max,
                             children: [
                               Container(
-                                width: 1160.0,
+                                width: double.infinity,
                                 height: 633.0,
                                 decoration: BoxDecoration(
                                   color: FlutterFlowTheme.of(context)
@@ -485,7 +488,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                   mainAxisSize: MainAxisSize.max,
                                   children: [
                                     Container(
-                                      width: 1160.0,
+                                      width: double.infinity,
                                       height: 81.0,
                                       decoration: BoxDecoration(),
                                       child: Padding(
@@ -1028,7 +1031,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                           FlutterFlowTheme.of(context).gray200,
                                     ),
                                     Container(
-                                      width: 1160.0,
+                                      width: double.infinity,
                                       height: 481.0,
                                       decoration: BoxDecoration(
                                         color: FlutterFlowTheme.of(context)
@@ -1042,7 +1045,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                         mainAxisSize: MainAxisSize.max,
                                         children: [
                                           Container(
-                                            width: 1160.0,
+                                            width: double.infinity,
                                             decoration: BoxDecoration(
                                               color: Color(0xFFFAFAFA),
                                               border: Border.all(
@@ -1460,7 +1463,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                   final allLaudUSItem =
                                                       allLaudUS[allLaudUSIndex];
                                                   return Container(
-                                                    width: 1160.0,
+                                                    width: double.infinity,
                                                     height: 72.0,
                                                     decoration: BoxDecoration(
                                                       color: FlutterFlowTheme
@@ -1993,7 +1996,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                       ),
                                     ),
                                     Container(
-                                      width: 1160.0,
+                                      width: double.infinity,
                                       height: 68.0,
                                       decoration: BoxDecoration(),
                                       child: Column(
@@ -2401,7 +2404,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                     );
                   },
                 ),
-              ),
+              ),),
             ],
           ),
         ),

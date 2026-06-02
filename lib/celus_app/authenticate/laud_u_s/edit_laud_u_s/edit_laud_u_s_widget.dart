@@ -115,17 +115,18 @@ class _EditLaudUSWidgetState extends State<EditLaudUSWidget> {
           top: true,
           child: Row(
             mainAxisSize: MainAxisSize.max,
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Column(
                 mainAxisSize: MainAxisSize.max,
                 children: [
-                  Padding(
-                    padding:
-                        EdgeInsetsDirectional.fromSTEB(16.0, 16.0, 0.0, 0.0),
-                    child: Container(
-                      width: 72.0,
-                      height: 650.0,
+                  Expanded(
+                    child: Padding(
+                      padding:
+                          EdgeInsetsDirectional.fromSTEB(16.0, 16.0, 0.0, 16.0),
+                      child: Container(
+                        width: 72.0,
+                        height: double.infinity,
                       decoration: BoxDecoration(
                         color: FlutterFlowTheme.of(context).secondaryBackground,
                         borderRadius: BorderRadius.circular(16.0),
@@ -344,10 +345,12 @@ class _EditLaudUSWidgetState extends State<EditLaudUSWidget> {
                       ),
                     ),
                   ),
+                  ),
                 ],
               ),
-              Padding(
-                padding: EdgeInsetsDirectional.fromSTEB(32.0, 16.0, 32.0, 16.0),
+              Expanded(
+                child: Padding(
+                  padding: EdgeInsetsDirectional.fromSTEB(32.0, 16.0, 32.0, 16.0),
                 child: SingleChildScrollView(
                   child: Column(
                     mainAxisSize: MainAxisSize.max,
@@ -359,7 +362,7 @@ class _EditLaudUSWidgetState extends State<EditLaudUSWidget> {
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
                           Container(
-                            width: 1160.0,
+                            width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
                               color: FlutterFlowTheme.of(context)
@@ -543,7 +546,7 @@ class _EditLaudUSWidgetState extends State<EditLaudUSWidget> {
                         mainAxisSize: MainAxisSize.max,
                         children: [
                           Container(
-                            width: 1160.0,
+                            width: double.infinity,
                             height: 1100.0,
                             decoration: BoxDecoration(
                               color: FlutterFlowTheme.of(context)
@@ -2497,7 +2500,7 @@ class _EditLaudUSWidgetState extends State<EditLaudUSWidget> {
                     ].divide(SizedBox(height: 22.0)),
                   ),
                 ),
-              ),
+              ),),
             ],
           ),
         ),
