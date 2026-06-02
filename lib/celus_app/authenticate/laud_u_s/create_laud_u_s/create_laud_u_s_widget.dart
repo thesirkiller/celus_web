@@ -320,7 +320,7 @@ class _CreateLaudUSWidgetState extends State<CreateLaudUSWidget> {
                         mainAxisSize: MainAxisSize.max,
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
@@ -435,7 +435,7 @@ class _CreateLaudUSWidgetState extends State<CreateLaudUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                       InkWell(
@@ -504,7 +504,7 @@ class _CreateLaudUSWidgetState extends State<CreateLaudUSWidget> {
                       Row(
                         mainAxisSize: MainAxisSize.max,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 1100.0,
                             decoration: BoxDecoration(
@@ -2510,7 +2510,7 @@ class _CreateLaudUSWidgetState extends State<CreateLaudUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                     ].divide(SizedBox(height: 22.0)),

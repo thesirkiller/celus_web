@@ -319,7 +319,7 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                           Row(
                             mainAxisSize: MainAxisSize.max,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 72.0,
                                 decoration: BoxDecoration(
@@ -416,7 +416,7 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                                     ],
                                   ),
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                           Row(
@@ -1213,7 +1213,7 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                           Row(
                             mainAxisSize: MainAxisSize.max,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 250.0,
                                 decoration: BoxDecoration(
@@ -3758,13 +3758,13 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                                     ),
                                   ],
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                           Row(
                             mainAxisSize: MainAxisSize.max,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 496.0,
                                 decoration: BoxDecoration(
@@ -4776,7 +4776,7 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                                     ),
                                   ],
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                         ].divide(SizedBox(height: 22.0)),

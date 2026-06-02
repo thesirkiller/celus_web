@@ -347,7 +347,7 @@ class _UsersWidgetState extends State<UsersWidget> {
                             mainAxisSize: MainAxisSize.max,
                             crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 72.0,
                                 decoration: BoxDecoration(
@@ -464,13 +464,13 @@ class _UsersWidgetState extends State<UsersWidget> {
                                     ],
                                   ),
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                           Row(
                             mainAxisSize: MainAxisSize.max,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 635.0,
                                 decoration: BoxDecoration(
@@ -2307,7 +2307,7 @@ class _UsersWidgetState extends State<UsersWidget> {
                                     ),
                                   ],
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                         ].divide(SizedBox(height: 22.0)),

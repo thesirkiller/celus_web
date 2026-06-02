@@ -319,7 +319,7 @@ class _AnalyticsWidgetState extends State<AnalyticsWidget> {
                       mainAxisSize: MainAxisSize.max,
                       crossAxisAlignment: CrossAxisAlignment.center,
                       children: [
-                        Container(
+                        Expanded(child: Container(
                           width: double.infinity,
                           height: 72.0,
                           decoration: BoxDecoration(
@@ -427,13 +427,13 @@ class _AnalyticsWidgetState extends State<AnalyticsWidget> {
                               ],
                             ),
                           ),
-                        ),
+                        )),
                       ],
                     ),
                     Row(
                       mainAxisSize: MainAxisSize.max,
                       children: [
-                        Container(
+                        Expanded(child: Container(
                           width: double.infinity,
                           decoration: BoxDecoration(
                             color: FlutterFlowTheme.of(context)
@@ -4637,7 +4637,7 @@ class _AnalyticsWidgetState extends State<AnalyticsWidget> {
                                 ),
                             ],
                           ),
-                        ),
+                        )),
                       ],
                     ),
                   ].divide(SizedBox(height: 22.0)),

@@ -349,7 +349,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                             mainAxisSize: MainAxisSize.max,
                             crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 72.0,
                                 decoration: BoxDecoration(
@@ -466,13 +466,13 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                     ],
                                   ),
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                           Row(
                             mainAxisSize: MainAxisSize.max,
                             children: [
-                              Container(
+                              Expanded(child: Container(
                                 width: double.infinity,
                                 height: 633.0,
                                 decoration: BoxDecoration(
@@ -2396,7 +2396,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                     ),
                                   ],
                                 ),
-                              ),
+                              )),
                             ],
                           ),
                         ].divide(SizedBox(height: 22.0)),

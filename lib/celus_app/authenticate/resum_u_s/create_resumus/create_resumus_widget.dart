@@ -326,7 +326,7 @@ class _CreateResumusWidgetState extends State<CreateResumusWidget> {
                         mainAxisSize: MainAxisSize.max,
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
@@ -441,7 +441,7 @@ class _CreateResumusWidgetState extends State<CreateResumusWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                       InkWell(
@@ -510,7 +510,7 @@ class _CreateResumusWidgetState extends State<CreateResumusWidget> {
                       Row(
                         mainAxisSize: MainAxisSize.max,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 1100.0,
                             decoration: BoxDecoration(
@@ -3155,7 +3155,7 @@ class _CreateResumusWidgetState extends State<CreateResumusWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                     ].divide(SizedBox(height: 22.0)),

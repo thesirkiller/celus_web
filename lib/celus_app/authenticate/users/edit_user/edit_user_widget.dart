@@ -414,7 +414,7 @@ class _EditUserWidgetState extends State<EditUserWidget> {
                         mainAxisSize: MainAxisSize.max,
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
@@ -529,7 +529,7 @@ class _EditUserWidgetState extends State<EditUserWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                       InkWell(
@@ -598,7 +598,7 @@ class _EditUserWidgetState extends State<EditUserWidget> {
                       Row(
                         mainAxisSize: MainAxisSize.max,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 482.0,
                             decoration: BoxDecoration(
@@ -2812,7 +2812,7 @@ class _EditUserWidgetState extends State<EditUserWidget> {
                                 ),
                               ],
                             ),
-                          ),
+                          )),
                         ],
                       ),
                     ].divide(SizedBox(height: 22.0)),

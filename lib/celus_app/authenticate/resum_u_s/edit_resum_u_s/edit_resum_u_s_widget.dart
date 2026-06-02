@@ -383,7 +383,7 @@ class _EditResumUSWidgetState extends State<EditResumUSWidget> {
                         mainAxisSize: MainAxisSize.max,
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
@@ -498,7 +498,7 @@ class _EditResumUSWidgetState extends State<EditResumUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                       InkWell(
@@ -567,7 +567,7 @@ class _EditResumUSWidgetState extends State<EditResumUSWidget> {
                       Row(
                         mainAxisSize: MainAxisSize.max,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 1100.0,
                             decoration: BoxDecoration(
@@ -3162,7 +3162,7 @@ class _EditResumUSWidgetState extends State<EditResumUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                     ].divide(SizedBox(height: 22.0)),

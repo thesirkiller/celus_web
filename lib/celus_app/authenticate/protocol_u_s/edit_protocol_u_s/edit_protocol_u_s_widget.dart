@@ -369,7 +369,7 @@ class _EditProtocolUSWidgetState extends State<EditProtocolUSWidget> {
                         mainAxisSize: MainAxisSize.max,
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
@@ -484,7 +484,7 @@ class _EditProtocolUSWidgetState extends State<EditProtocolUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                       InkWell(
@@ -553,7 +553,7 @@ class _EditProtocolUSWidgetState extends State<EditProtocolUSWidget> {
                       Row(
                         mainAxisSize: MainAxisSize.max,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 1250.0,
                             decoration: BoxDecoration(
@@ -3298,7 +3298,7 @@ class _EditProtocolUSWidgetState extends State<EditProtocolUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                     ].divide(SizedBox(height: 22.0)),

@@ -323,7 +323,7 @@ class _ProtocolUSWidgetState extends State<ProtocolUSWidget> {
                         mainAxisSize: MainAxisSize.max,
                         crossAxisAlignment: CrossAxisAlignment.center,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 72.0,
                             decoration: BoxDecoration(
@@ -438,13 +438,13 @@ class _ProtocolUSWidgetState extends State<ProtocolUSWidget> {
                                 ],
                               ),
                             ),
-                          ),
+                          )),
                         ],
                       ),
                       Row(
                         mainAxisSize: MainAxisSize.max,
                         children: [
-                          Container(
+                          Expanded(child: Container(
                             width: double.infinity,
                             height: 635.0,
                             decoration: BoxDecoration(
@@ -2401,7 +2401,7 @@ class _ProtocolUSWidgetState extends State<ProtocolUSWidget> {
                                 );
                               },
                             ),
-                          ),
+                          )),
                         ],
                       ),
                     ].divide(SizedBox(height: 22.0)),
