@@ -879,11 +879,13 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                                                             ),
                                                       ),
                                                       TextSpan(
-                                                        text:
-                                                            FFLocalizations.of(
-                                                                    context)
-                                                                .getText(
-                                                          'pm4ftq8h' /* 485.685,00 */,
+                                                        text: formatNumber(
+                                                          GetsGroup.listUsersNotFilterCall
+                                                              .totalTransacted(
+                                                                columnListUsersNotFilterResponse.jsonBody,
+                                                              ),
+                                                          formatType: FormatType.decimal,
+                                                          decimalType: DecimalType.commaDecimal,
                                                         ),
                                                         style: FlutterFlowTheme
                                                                 .of(context)
@@ -1154,50 +1156,46 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                                                   width: 227.0,
                                                   height: 32.0,
                                                   child: FlutterFlowLineChart(
-                                                    data: [
-                                                      FFLineChartData(
-                                                        xData: List.generate(
-                                                            random_data
-                                                                .randomInteger(
-                                                                    5, 5),
-                                                            (index) => random_data
-                                                                .randomInteger(
-                                                                    0, 10)),
-                                                        yData: List.generate(
-                                                            random_data
-                                                                .randomInteger(
-                                                                    5, 5),
-                                                            (index) => random_data
-                                                                .randomInteger(
-                                                                    0, 10)),
-                                                        settings:
-                                                            LineChartBarData(
-                                                          color: Colors.white,
-                                                          barWidth: 1.0,
-                                                          isCurved: true,
-                                                          dotData: FlDotData(
-                                                              show: false),
-                                                        ),
-                                                      )
-                                                    ],
-                                                    chartStylingInfo:
-                                                        ChartStylingInfo(
-                                                      backgroundColor:
-                                                          FlutterFlowTheme.of(
-                                                                  context)
-                                                              .mainPrimary500,
-                                                      showBorder: false,
-                                                    ),
-                                                    axisBounds: AxisBounds(),
-                                                    xAxisLabelInfo:
-                                                        AxisLabelInfo(
-                                                      reservedSize: 32.0,
-                                                    ),
-                                                    yAxisLabelInfo:
-                                                        AxisLabelInfo(
-                                                      reservedSize: 40.0,
-                                                    ),
-                                                  ),
+                                                     data: [
+                                                       FFLineChartData(
+                                                         xData: GetsGroup.listUsersNotFilterCall
+                                                             .chartXData(
+                                                                 columnListUsersNotFilterResponse
+                                                                     .jsonBody) ??
+                                                             [],
+                                                         yData: GetsGroup.listUsersNotFilterCall
+                                                             .chartYData(
+                                                                 columnListUsersNotFilterResponse
+                                                                     .jsonBody) ??
+                                                             [],
+                                                         settings:
+                                                             LineChartBarData(
+                                                           color: Colors.white,
+                                                           barWidth: 1.0,
+                                                           isCurved: true,
+                                                           dotData: FlDotData(
+                                                               show: false),
+                                                         ),
+                                                       )
+                                                     ],
+                                                     chartStylingInfo:
+                                                         ChartStylingInfo(
+                                                       backgroundColor:
+                                                           FlutterFlowTheme.of(
+                                                                   context)
+                                                               .mainPrimary500,
+                                                       showBorder: false,
+                                                     ),
+                                                     axisBounds: AxisBounds(),
+                                                     xAxisLabelInfo:
+                                                         AxisLabelInfo(
+                                                       reservedSize: 32.0,
+                                                     ),
+                                                     yAxisLabelInfo:
+                                                         AxisLabelInfo(
+                                                       reservedSize: 40.0,
+                                                     ),
+                                                   ),
                                                 ),
                                               ],
                                             ),
@@ -1650,10 +1648,13 @@ class _DashboardWidgetState extends State<DashboardWidget> {
                                                                           .max,
                                                                   children: [
                                                                     Text(
-                                                                      FFLocalizations.of(
-                                                                              context)
-                                                                          .getText(
-                                                                        '4lkvjk88' /* 62.070 */,
+                                                                      valueOrDefault<String>(
+                                                                        GetsGroup.listUsersNotFilterCall
+                                                                            .activeSubscribersCount(
+                                                                              columnListUsersNotFilterResponse.jsonBody,
+                                                                            )
+                                                                            ?.toString(),
+                                                                        '0',
                                                                       ),
                                                                       style: FlutterFlowTheme.of(
                                                                               context)

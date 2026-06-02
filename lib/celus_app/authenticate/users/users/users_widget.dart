@@ -1042,8 +1042,10 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                   mainAxisSize:
                                                       MainAxisSize.max,
                                                   children: [
-                                                    Container(
-                                                      width: 376.0,
+Expanded(
+                                                      flex: 4,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1116,9 +1118,12 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 271.0,
+Expanded(
+                                                      flex: 3,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1191,9 +1196,12 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 173.0,
+Expanded(
+                                                      flex: 2,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1266,9 +1274,12 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 129.0,
+Expanded(
+                                                      flex: 2,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1341,9 +1352,12 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 129.0,
+Expanded(
+                                                      flex: 2,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1410,8 +1424,10 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                  ],
+                                                    SizedBox(width: 80.0),
+                                                   ],
                                                 ),
                                                 Divider(
                                                   height: 1.0,
@@ -1463,9 +1479,11 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                           mainAxisSize:
                                                               MainAxisSize.max,
                                                           children: [
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 4,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 367.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1507,10 +1525,13 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 3,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 271.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1552,10 +1573,13 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 2,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 173.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1597,10 +1621,13 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 2,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 135.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1638,10 +1665,13 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 2,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 129.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1720,6 +1750,7 @@ class _UsersWidgetState extends State<UsersWidget> {
                                                                   ],
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
                                                             ClipRRect(
                                                               child: Container(

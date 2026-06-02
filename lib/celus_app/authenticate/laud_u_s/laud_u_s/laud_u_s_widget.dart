@@ -1060,8 +1060,10 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                   mainAxisSize:
                                                       MainAxisSize.max,
                                                   children: [
-                                                    Container(
-                                                      width: 376.0,
+Expanded(
+                                                      flex: 4,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1134,9 +1136,12 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 271.0,
+Expanded(
+                                                      flex: 3,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1209,9 +1214,12 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 173.0,
+Expanded(
+                                                      flex: 2,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1284,9 +1292,12 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 129.0,
+Expanded(
+                                                      flex: 2,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1359,9 +1370,12 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                    Container(
-                                                      width: 129.0,
+Expanded(
+                                                      flex: 2,
+                                                      child:                                                     Container(
+                                                      
                                                       height: 44.0,
                                                       decoration: BoxDecoration(
                                                         color: FlutterFlowTheme
@@ -1428,8 +1442,10 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                               width: 4.0)),
                                                         ),
                                                       ),
+                                                    )
                                                     ),
-                                                  ],
+                                                    SizedBox(width: 80.0),
+                                                   ],
                                                 ),
                                                 Divider(
                                                   height: 1.0,
@@ -1481,9 +1497,11 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                           mainAxisSize:
                                                               MainAxisSize.max,
                                                           children: [
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 4,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 367.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1525,10 +1543,13 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 3,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 271.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1571,10 +1592,13 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 2,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 173.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1617,6 +1641,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                                   ),
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
                                                             FutureBuilder<
                                                                 ApiCallResponse>(
@@ -1711,9 +1736,11 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                                 );
                                                               },
                                                             ),
-                                                            ClipRRect(
+Expanded(
+                                                              flex: 2,
+                                                              child:                                                             ClipRRect(
                                                               child: Container(
-                                                                width: 129.0,
+                                                                
                                                                 height: 70.0,
                                                                 decoration:
                                                                     BoxDecoration(),
@@ -1790,6 +1817,7 @@ class _LaudUSWidgetState extends State<LaudUSWidget> {
                                                                   ],
                                                                 ),
                                                               ),
+                                                            )
                                                             ),
                                                             ClipRRect(
                                                               child: Container(

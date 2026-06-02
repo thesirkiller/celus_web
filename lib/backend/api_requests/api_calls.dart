@@ -358,10 +358,20 @@ class ListUsersNotFilterCall {
         };
       }).toList();
       
+      final statsResponse = await SupaFlow.client.rpc('get_dashboard_stats');
+      final Map<String, dynamic> stats = statsResponse is Map<String, dynamic>
+          ? statsResponse
+          : (statsResponse as Map?)?.cast<String, dynamic>() ?? {};
+
       final body = {
         'users': mappedUsers,
         'total': total,
         'limit': limit,
+        'activeSubscribersCount': stats['activeSubscribersCount'] ?? 0,
+        'totalTransacted': double.tryParse(stats['totalTransacted']?.toString() ?? '') ?? 0.0,
+        'chartXData': stats['chartXData'] ?? [],
+        'chartYData': stats['chartYData'] ?? [],
+        'chartLabels': stats['chartLabels'] ?? [],
       };
       
       return ApiCallResponse(body, {}, 200);
@@ -491,6 +501,33 @@ class ListUsersNotFilterCall {
         response,
         r'''$.limit''',
       ));
+  int? activeSubscribersCount(dynamic response) => castToType<int>(getJsonField(
+        response,
+        r'''$.activeSubscribersCount''',
+      ));
+  double? totalTransacted(dynamic response) => castToType<double>(getJsonField(
+        response,
+        r'''$.totalTransacted''',
+      ));
+  List? chartXData(dynamic response) => getJsonField(
+        response,
+        r'''$.chartXData''',
+        true,
+      ) as List?;
+  List? chartYData(dynamic response) => getJsonField(
+        response,
+        r'''$.chartYData''',
+        true,
+      ) as List?;
+  List<String>? chartLabels(dynamic response) => (getJsonField(
+        response,
+        r'''$.chartLabels''',
+        true,
+      ) as List?)
+          ?.withoutNulls
+          .map((x) => castToType<String>(x))
+          .withoutNulls
+          .toList();
 }
 
 class GetAllLaudUSCall {
